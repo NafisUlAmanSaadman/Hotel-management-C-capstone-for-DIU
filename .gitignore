@@ -1,0 +1,10 @@
+# Compiled binaries/executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Local data files
+rooms.txt
+bookings.txt
+temp.txt
