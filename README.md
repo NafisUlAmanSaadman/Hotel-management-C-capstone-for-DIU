@@ -146,10 +146,11 @@ You need a C compiler installed on your system.
 ---
 
 ## 📈 Future Roadmap
+* **Validation checks (Implemented):** Added robust input safety wrappers, buffer overflow protections, and numeric validation to prevent infinite console loops.
+* **Check-Out Flow (Implemented):** Guests can now check out, which archives their stay details to `history.txt` and marks the room as available.
 * **Database Integration:** Port file-based system to SQLite or MySQL for scalability.
 * **GUI Frontend:** Design a graphical desktop layout using GTK, Qt, or Raylib.
 * **Authentication Enhancements:** Support multiple admin accounts and password hashing.
-* **Validation checks:** Add boundary testing to check telephone length and character inputs.
 
 ---
 
